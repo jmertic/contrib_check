@@ -16,7 +16,7 @@ contrib-check = "contrib_check.main:main"
 python = "^3.12"
 PyYAML = "^6.0.4"
 GitPython = "^3.2.1"
-PyGithub = "^2.10.0"
+PyGithub = "^2.11.0"
 alive-progress = "^3.3.0"
 
 [tool.poetry.group.dev.dependencies]
